@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+    <File Path="UnitConversion.gitignore" />
+  </Folder>
+  <Project Path="UnitConversion.API/UnitConversion.API.csproj" />
+  <Project Path="UnitConversion.Tests/UnitConversion.Tests.csproj" />
+</Solution>
